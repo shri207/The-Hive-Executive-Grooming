@@ -1,0 +1,2 @@
+node_modules/node-fetch/README.md:156:  globalThis.fetch = fetch
+node_modules/formdata-polyfill/FormData.js:421:    global.fetch = function (input, init) {

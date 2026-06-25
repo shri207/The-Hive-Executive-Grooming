@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+
+  --color-graphite: #1C1C1E;
+  --color-titanium: #70757A;
+  --color-steel: #C7C9CC;
+  --color-amber: #FFB547;
+  --color-ivory: #F8F8F5;
+}
+
+body {
+  background-color: var(--color-graphite);
+  color: var(--color-ivory);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}

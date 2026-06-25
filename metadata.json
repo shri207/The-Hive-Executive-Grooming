@@ -1,0 +1,8 @@
+{
+  "name": "The Hive Executive Grooming",
+  "description": "Premium grooming services tailored for professionals who value precision, confidence and efficiency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
